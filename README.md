@@ -4,9 +4,13 @@ Business Informatics student in Salzburg. I build the tools I use every day with
 
 ## What I'm working on
 
-### [FLIP Prompt Architect](https://github.com/Tobeiyyy/FLIP-prompt-architect)
+### [Studien-Assistent](https://github.com/Tobeiyyy/studien-assistent)
 
-A meta-prompt framework for Claude that interviews you before it builds anything. It routes your idea to the right artifact class — one-shot prompt, persistent assistant, skill, pipeline blueprint, coding-agent brief, or "just use the tool you already have" — and refuses to guess when it doesn't understand yet.
+A study assistant for my classmates and me. It lives in your study folder and runs in the Claude or ChatGPT desktop app. It pulls slides, exercises and deadlines from Moodle on its own, makes cheat sheets and practice exams in the format of the real one, grades your answers, and remembers where you stand in each subject. Setup needs no coding. The assistant itself is in German.
+
+### [Prompt Router](https://github.com/Tobeiyyy/prompt-router)
+
+A Claude plugin for everything an AI follows: prompts, assistants, skills, pipelines and test sets. You say what you want in one sentence. It works out what kind of thing that should be, checks whether something ready-made already does the job, asks only for what it cannot know, and then builds it. Up to version 3.3 it was one large skill called FLIP Prompt Architect.
 
 Built it because most prompt generators answer before they listen. This one does the opposite.
 
@@ -24,6 +28,6 @@ One Apple Music playlist per artist with their whole discography in release orde
 
 ---
 
-*I use all four myself. Each README says what is tested and what isn't.*
+*I use all five myself. Most of the READMEs say what is tested and what isn't.*
 
 If something here is useful to you, there's a [Ko-fi](https://ko-fi.com/tobeiyyy).
